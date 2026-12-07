@@ -1,0 +1,8 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+tqdm
+h5py
+transformers==4.44.0
+# torch is installed separately (see README) so the right CUDA build is used

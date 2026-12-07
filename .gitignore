@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Datasets and downloaded data (large; fetched by the scripts)
+mosei_data/
+mosei_pkl/
+*.hdf5
+*.pkl
+
+# Cached features and trained checkpoints (regenerated)
+mosei_features.pt
+*.pt
+
+# Single-run outputs (the committed copies live in results/)
+results.json
+degradation_curve.png
+
+.DS_Store
